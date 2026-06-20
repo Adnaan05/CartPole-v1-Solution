@@ -18,6 +18,12 @@ differently by the agent which was tampering the learning process. A simple solu
 
 **2.** The next problem was that the agent already found exploitations in first few frames despite the epsilon factor kept high at initial stages. The cause of this was because of the initialization of the Q-table with zeros, which meant tiny positive rewards influenced the agent to exploit in early stages itself. To address this, I initialized the Q-table with 10s. 
 
+
+## Result
+The project sucessfully solved the problem, balancing the pole for 500 frames which was the maximum threshold. Have a look at it:
+
+![Result](Result.gif)
+
 ## How To Run
 Execution of this project is simple.
 
