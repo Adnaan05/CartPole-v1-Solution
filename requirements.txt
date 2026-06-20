@@ -1,0 +1,10 @@
+# Core array processing
+numpy>=1.24.0
+
+# Standard RL benchmark environment suite
+gymnasium[classic-control]>=0.29.1
+
+# Optional but helpful if you want to plot rewards or heatmaps later
+matplotlib>=3.7.0
+
+pygame
