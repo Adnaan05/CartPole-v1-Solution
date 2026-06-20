@@ -13,7 +13,7 @@ You can check the CartPole problem description [Here.](https://gymnasium.farama.
 
 ## Problems Faced
 **1.** The initial problem was the continuous values of angular tilt of the pole where, even 0.001 difference of values were treated 
-differently by the agent which was tampering the learning process. A simple solution to this was to desing and utilize a descritization function were we split the continous range of these angular values between -12 to 12 degrees to 
+differently by the agent which was tampering the learning process. A simple solution to this was to design and utilize a descritization function were we split the continous range of these angular values between -12 to 12 degrees to 
 6 buckets that act as the border. 
 
 **2.** The next problem was that the agent already found exploitations in first few frames despite the epsilon factor kept high at initial stages. The cause of this was because of the initialization of the Q-table with zeros, which meant tiny positive rewards influenced the agent to exploit in early stages itself. To address this, I initialized the Q-table with 10s. 
